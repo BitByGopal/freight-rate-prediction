@@ -1,0 +1,4 @@
+# Spotter's raw data is not re-published; see README for where to put it
+data/
+.venv/
+__pycache__/
